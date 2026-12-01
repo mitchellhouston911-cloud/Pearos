@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle shadow underneath pear -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M54,36 C46,36 42,43 42,50 C42,56 37,60 35,67 C33,76 39,85 48,86 C51,86 53,85 54,85 C55,85 57,86 60,86 C69,85 75,76 73,67 C71,60 66,56 66,50 C66,43 62,36 54,36 Z" />
+    <!-- Pear body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 C46,34 42,41 42,48 C42,54 37,58 35,65 C33,74 39,83 48,84 C51,84 53,83 54,83 C55,83 57,84 60,84 C69,83 75,74 73,65 C71,58 66,54 66,48 C66,41 62,34 54,34 Z" />
+    <!-- Stem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52.8,35 L52.8,26.8 C52.8,25.2 55.2,25.2 55.2,26.8 L55.2,35 Z" />
+    <!-- Leaf -->
+    <path
+        android:fillColor="#6EE7B7"
+        android:pathData="M56,31 C58,24 65,22 69,24 C68,29 62,32 56,31 Z" />
+</vector>

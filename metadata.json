@@ -1,0 +1,6 @@
+{
+  "name": "PearOS",
+  "description": "Clean-room iOS-style Android home launcher with Dynamic Island, Control Center, Spotlight search, real app launching, and built-in mini-apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
